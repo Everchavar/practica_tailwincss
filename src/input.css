@@ -1,1 +1,9 @@
 @import "tailwindcss";
+
+@utility titulo__footer {
+    @apply text-green-400 font-bold text-3xl underline;
+}
+
+@utility link__footer {
+    @apply text-white font-semibold text-sm transition-colors duration-200 hover:text-green-400;
+}
